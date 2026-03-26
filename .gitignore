@@ -1,0 +1,36 @@
+# Dataset — too large for GitHub (700MB+)
+data/MSLR-WEB10K/
+data/processed/
+ 
+# Trained model binary — use .json sidecar instead
+models/*.joblib
+ 
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+ 
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+ 
+# Conda / virtualenv
+.env
+.venv
+env/
+venv/
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# IDEs
+.vscode/
+.idea/
+*.swp
+ 
+# Logs
