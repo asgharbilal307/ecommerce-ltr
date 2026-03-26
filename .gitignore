@@ -1,6 +1,8 @@
 # Dataset — too large for GitHub (700MB+)
 data/MSLR-WEB10K/
 data/processed/
+*.db
+anaconda_projects/
  
 # Trained model binary — use .json sidecar instead
 models/*.joblib
