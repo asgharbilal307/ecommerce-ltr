@@ -9,10 +9,10 @@ a production-ready FastAPI.
 
 | Model | NDCG@5 | NDCG@10 | MRR | MAP |
 |---|---|---|---|---|
-| XGBRegressor (pointwise) | — | — | — | — |
-| XGBRanker (pairwise) | — | — | — | — |
-| LambdaMART default | — | — | — | — |
-| **LambdaMART tuned** | **—** | **—** | **—** | **—** |
+| XGBRegressor (pointwise) | 0.4649 | 0.4836 | 0.6741 | 0.3750 |
+| XGBRanker (pairwise) | 0.4527 | 0.4795 | 0.6618 | 0.3688 |
+| LambdaMART default | 0.4737 | 0.4933 | 0.6736 | 0.3729 |
+| **LambdaMART tuned** | 0.4696 | 0.4929 | 0.6604 | 0.3712 |
 
 
 
@@ -107,14 +107,6 @@ curl -X POST http://localhost:8000/v1/rank \
     "top_k": 3
   }'
 ```
-
-## What makes this project stand out
-
-- **Three LTR paradigms compared** — pointwise, pairwise, listwise on the same dataset
-- **NDCG optimised directly** — LambdaMART with `rank:ndcg` objective
-- **SHAP explainability** — every ranked result can include feature-level explanations
-- **Group-aware splits** — no query leaks across train/val/test
-- **Production API** — versioned endpoints, Pydantic validation, batch scoring, Docker
 
 ## Tech stack
 
