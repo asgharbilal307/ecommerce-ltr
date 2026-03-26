@@ -14,7 +14,7 @@ a production-ready FastAPI.
 | LambdaMART default | — | — | — | — |
 | **LambdaMART tuned** | **—** | **—** | **—** | **—** |
 
-*(Fill in after running 03_model_training.ipynb)*
+
 
 ## Project structure
 
